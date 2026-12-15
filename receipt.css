@@ -10,7 +10,7 @@
  body.print-student-receipt #app>.welcome,body.print-student-timetable #app>.welcome{display:none!important}
  body.print-student-receipt #app>.grid,body.print-student-timetable #app>.grid{display:block!important}
  body.print-student-receipt #app>.grid>*:not(#student-receipt-card),body.print-student-timetable #app>.grid>*:not(#student-timetable-card){display:none!important}
- body.print-student-receipt #student-receipt-card,body.print-student-timetable #student-timetable-card{display:block!important;width:100%!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:#fff!important}
+ body.print-student-receipt #app>.grid>#student-receipt-card,body.print-student-timetable #app>.grid>#student-timetable-card{display:block!important;width:100%!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:#fff!important}
  body.print-student-receipt #student-receipt-card .no-print,body.print-student-timetable #student-timetable-card .no-print{display:none!important}
  body.print-student-receipt #student-receipt-card .sample-receipt,body.print-student-timetable #student-timetable-card .tablewrap{display:block!important;max-width:none!important;margin:0!important;border:1px solid #aaa!important;border-radius:0!important;box-shadow:none!important;break-inside:avoid}
  body.print-student-timetable #student-timetable-card .student-print-toolbar{display:block!important}
